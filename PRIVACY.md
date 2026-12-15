@@ -27,4 +27,6 @@ Uygulama WhatsApp ile bağlı değildir ve onunla bir veri alışverişi yapmaz.
 
 ## İletişim
 
-Sorularınız için: mcozcan@outlook.com.tr ya da bu sayfanın **Issues** bölümü.
+Sorularınız için: iletisim@mcozcan.com ya da bu sayfanın **Issues** bölümü.
+
+Uygulamadaki bir klibin kaldırılmasını istiyorsanız (içerik kaldırma talebi) yine iletisim@mcozcan.com adresine yazabilirsiniz.
